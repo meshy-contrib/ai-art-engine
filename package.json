@@ -103,7 +103,7 @@
     "pngjs": "^7.0.0",
     "quickjs-emscripten-core": "0.31.0",
     "three": "^0.186.1",
-    "vue": "^3.5.17",
+    "vue": "^3.5.48",
     "vue-i18n": "^11.4.6",
     "vue-router": "^4.5.1"
   },
